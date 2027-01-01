@@ -11,4 +11,4 @@ An interactive dashboard about consumer complaints to US financial companies, an
 
 This is a saved copy with fixed numbers. It contains no complaint text. Reviewing cases, reading single complaints and live system health need the running service, which is not part of this demo.
 
-The model shown is the first one, TF-IDF with logistic regression. Source of the complaints: the public [Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/) of the US Consumer Financial Protection Bureau. Complaints are consumers' own statements and are not verified. A company with many complaints may simply have many customers.
+The model shown is ModernBERT, a language model trained further on 974,000 of these complaints. On 140,534 newer complaints it routes 81% without a person, and 94% of those go to the right product. Source of the complaints: the public [Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/) of the US Consumer Financial Protection Bureau. Complaints are consumers' own statements and are not verified. A company with many complaints may simply have many customers.
